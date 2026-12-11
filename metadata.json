@@ -1,0 +1,7 @@
+{
+  "name": "AegisVision: Adaptive Neuro-Radiology AI",
+  "description": "Adaptive multi-modal AI system for neuro-radiology diagnostics with quality gating, uncertainty estimation, profile-adapted reporting, and human-in-the-loop audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
